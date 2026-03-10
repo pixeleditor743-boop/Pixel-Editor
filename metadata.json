@@ -1,0 +1,5 @@
+{
+  "name": "NovaBird Islamic & Student Utility",
+  "description": "A futuristic Islamic and Student utility app with AI integration, featuring Quran, Tasbih, Qibla finder, AI assistants, and more.",
+  "requestFramePermissions": ["camera", "microphone", "geolocation"]
+}
